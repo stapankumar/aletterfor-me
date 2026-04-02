@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aletterfor.me — write now, receive later</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>aletterfor.me</h1>
+    <p>write now. receive later.</p>
+</header>
+
+<div class="container">
+    <div class="card">
+        <textarea id="content" placeholder="Dear future me,&#10;&#10;Today I am..."></textarea>
+
+        <hr class="divider">
+
+        <input type="email" id="email" placeholder="your@email.com">
+
+        <div class="options" id="delivery-options">
+            <button class="option-btn" data-days="90">3 months</button>
+            <button class="option-btn active" data-days="180">6 months</button>
+            <button class="option-btn" data-days="365">1 year</button>
+            <button class="option-btn" data-days="custom">custom</button>
+        </div>
+
+        <input type="number" id="custom-days" placeholder="how many days?">
+
+        <div class="toggle-row">
+            <span>make this letter public (anonymous)</span>
+            <label class="toggle">
+                <input type="checkbox" id="is-public">
+                <span class="slider"></span>
+            </label>
+        </div>
+
+        <button class="send-btn" id="send-btn" onclick="sendLetter()">
+            seal & send 💌
+        </button>
+
+        <div class="message" id="message"></div>
+    </div>
+
+    <div class="public-section">
+        <h2>letters from strangers</h2>
+        <div id="public-letters"></div>
+    </div>
+</div>
+
+<footer>
+    aletterfor.me — open source, MIT license
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

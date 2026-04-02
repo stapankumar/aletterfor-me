@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+sqlalchemy
+apscheduler
+resend
+python-dotenv
+pydantic[email]
